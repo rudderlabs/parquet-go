@@ -6,7 +6,7 @@ GO=go
 
 # go tools versions
 govulncheck=golang.org/x/vuln/cmd/govulncheck@latest
-gotestsum=gotest.tools/gotestsum@v1.11.0
+gotestsum=gotest.tools/gotestsum@v1.13.0
 gitleaks=github.com/zricethezav/gitleaks/v8@v8.18.4
 
 test: install-tools test-run test-teardown
