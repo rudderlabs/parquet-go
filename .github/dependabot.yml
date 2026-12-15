@@ -7,12 +7,19 @@ updates:
     open-pull-requests-limit: 10
     cooldown:
       default-days: 7
+      exclude:
+        - "rudderlabs/*"
     groups:
+      actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
       github-actions-minor-patch:
         applies-to: version-updates
         patterns: ["*"]
-        update-types: ["minor", "patch"]
     labels: ["dependencies", "github-actions"]
+    # ci commits are hidden in the changelog, so an action bump cuts no release.
+    commit-message:
+      prefix: "ci"
   - package-ecosystem: "gomod"
     directory: "/"
     schedule:
@@ -20,9 +27,18 @@ updates:
     open-pull-requests-limit: 10
     cooldown:
       default-days: 7
+      exclude:
+        - "github.com/rudderlabs/*"
     groups:
+      go-security:
+        applies-to: security-updates
+        patterns: ["*"]
       gomod-minor-patch:
         applies-to: version-updates
         patterns: ["*"]
         update-types: ["minor", "patch"]
     labels: ["dependencies", "golang"]
+    # chore commits are visible in the changelog, so a module bump is releasable.
+    commit-message:
+      prefix: "chore"
+      include: "scope"

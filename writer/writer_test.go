@@ -272,6 +272,9 @@ func TestColumnIndexMinMaxAndNullPages(t *testing.T) {
 		assert.NoError(t, err)
 	}
 
+	// Flush at both boundaries so the all-null rows form their own pages.
+	assert.NoError(t, pw.Flush(false))
+
 	// 40 rows with all null values
 	for i := 40; i < 80; i++ {
 		entry := Entry{
@@ -284,6 +287,8 @@ func TestColumnIndexMinMaxAndNullPages(t *testing.T) {
 		err = pw.Write(entry)
 		assert.NoError(t, err)
 	}
+
+	assert.NoError(t, pw.Flush(false))
 
 	// 40 rows with mixed null/non-null values
 	probability := 0.4
