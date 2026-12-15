@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.5](https://github.com/rudderlabs/parquet-go/compare/v0.0.4...v0.0.5) (2026-12-15)
+
+
+### Miscellaneous
+
+* **deps:** bump the gomod-minor-patch group across 1 directory with 3 updates ([#25](https://github.com/rudderlabs/parquet-go/issues/25)) ([86e8f75](https://github.com/rudderlabs/parquet-go/commit/86e8f75f050861cde6388b0adf4a5359b5771132))
+
 ## [0.0.4](https://github.com/rudderlabs/parquet-go/compare/v0.0.3...v0.0.4) (2026-12-15)
 
 
