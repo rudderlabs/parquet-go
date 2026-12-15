@@ -1,6 +1,6 @@
 module github.com/xitongsys/parquet-go
 
-go 1.25.0
+go 1.27.5
 
 require (
 	github.com/apache/arrow/go/arrow v0.0.0-20200730104253-651201b0f516
@@ -18,5 +18,4 @@ require (
 	github.com/jmespath/go-jmespath v0.3.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/xerrors v0.0.0-20191204190536-9bdfabe68543 // indirect
-	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
