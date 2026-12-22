@@ -8,7 +8,7 @@ require (
 	github.com/aws/aws-sdk-go v1.55.8
 	github.com/goccy/go-reflect v1.2.0
 	github.com/golang/snappy v1.0.0
-	github.com/klauspost/compress v1.20.5
+	github.com/klauspost/compress v1.21.0
 	github.com/pierrec/lz4/v4 v4.1.35
 	github.com/stretchr/testify v1.12.1
 	github.com/xitongsys/parquet-go-source v0.0.0-20200817004010-026bad9b25d0
